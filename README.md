@@ -1,4 +1,3 @@
-```markdown
 # Proyecto SQL - Gestión del Mantenimiento
 
 ![Diagrama Entidad Relación](docs/der.png)
@@ -57,5 +56,5 @@ Scripts SQL utilizados para la creación de la base de datos.
 ## Estado del proyecto
 
 Este repositorio corresponde a la primera versión pública del proyecto y forma parte de mi portfolio personal. En futuras versiones se incorporarán nuevos módulos, consultas SQL y funcionalidades adicionales manteniendo siempre la confidencialidad de la información original.
-```
+
 
